@@ -1,0 +1,14 @@
+Ideas:
+	Death notes
+	achievements
+	challenges
+
+Features:
+	winning
+	Ally
+	Attacking anyone with a weapon?
+	weapon should break AFTER hitting and reaching 0 or less, also remove it
+	ALL Aces are 20
+
+Bugs:
+	Killing cards adds them back to discard pile, even if it's still a weapon or ally

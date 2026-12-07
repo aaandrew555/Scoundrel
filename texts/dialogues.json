@@ -1,0 +1,4 @@
+{
+    "give up": ["Another one falls to the dungeon...", "With no more strength left to continue, you fall to the ground...", "You feel tired, maybe a little nap will help?"],
+    "death": ["You are dead!", "You slowly bleed out from all of your injuries"]
+}
